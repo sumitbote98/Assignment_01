@@ -1,7 +1,5 @@
-# Assignment_01
+# Assignment_01 - – MySQL
 
-
-# Assignment 1 – MySQL
 **Date:** 16 December 2026   
 **Subject:** MySQL Database Management
 
