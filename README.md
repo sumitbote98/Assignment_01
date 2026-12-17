@@ -1,4 +1,4 @@
-# Assignment_01 - – MySQL
+# Assignment_01 - MySQL
 
 **Date:** 16 December 2026   
 **Subject:** MySQL Database Management
@@ -52,7 +52,7 @@ This repository contains the solutions for Assignment 1 of MySQL. The assignment
 4. Execute the SQL file:
 
 ```sql
-SOURCE assignment-1.sql;
+SOURCE assignment1.sql;
 ```
 
 5. Run the SELECT queries to verify the results.
